@@ -1,8 +1,8 @@
-# Component convertisor — plugin Penpot
+# Ça change tout — plugin Penpot
 
 Décline un ou plusieurs composants tokenisés (bouton, champ…) en variante tablette ou mobile, sans dupliquer les composants : le plugin crée des jeux de tokens et un thème qui les active. Respecte les 3 niveaux Fondation → Sémantique → Composants : le mode ou l'appareil vit dans le jeu, jamais dans le nom.
 
-**Version : V3**
+**Version : V5**
 
 **Lien d'installation (manifest) :** `https://smeeters.github.io/convertisor/manifest.json`
 **Dépôt (téléchargement) :** https://github.com/smeeters/convertisor
@@ -32,6 +32,8 @@ Décline un ou plusieurs composants tokenisés (bouton, champ…) en variante ta
 - Valeurs fixes non converties : rayon, padding, espacement, taille de police, épaisseur de trait
 
 ## Historique
+- V5 : nouveau titre « Ça change tout » (anciennement Component convertisor)
+- V4 : icône du plugin (pièce) ajoutée au manifest et à l'en-tête
 - V3 : « Utilisé par » déroulant sur chaque ligne du tableau
 - V2 : tableau Desktop / Tablette, aperçu avant application, rapport de conversion, traitement par lot, annulation
 - V1 : première version (variante tablette via jeu de tokens + thème)
@@ -41,4 +43,3 @@ Décline un ou plusieurs composants tokenisés (bouton, champ…) en variante ta
 - Largeur et hauteur ne sont pas analysées comme valeurs fixes.
 - Un sémantique surchargé change tous les tokens de composants qui l'utilisent ; l'aperçu le signale.
 - L'activation du thème peut prendre quelques secondes sur un gros fichier : case décochée par défaut.
-- Pas d'icône de plugin pour l'instant.

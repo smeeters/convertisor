@@ -1,4 +1,4 @@
-/* Icônes par type de token (tracés simples, trait 2 px) + logo provisoire. */
+/* Icônes par type de token (tracés simples, trait 2 px) + logo (icon.png). */
 'use strict';
 const TYPES = {
   borderRadius: { label: 'Rayon', svg: '<path d="M5 20V12a7 7 0 0 1 7-7h8"/>' },
@@ -14,7 +14,4 @@ function icType(type) {
   const t = TYPES[type];
   return `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${t ? t.svg : ''}</svg>`;
 }
-const LOGO = `<svg class="logo" viewBox="0 0 48 48" aria-hidden="true">
-<rect x="4" y="14" width="22" height="22" rx="5" fill="none" stroke="#FFF487" stroke-width="3"/>
-<rect x="22" y="8" width="22" height="30" rx="7" fill="none" stroke="#EEEBF5" stroke-width="3"/>
-</svg>`;
+const LOGO = '<img class="logo" src="icon.png" alt="" width="34" height="34">';

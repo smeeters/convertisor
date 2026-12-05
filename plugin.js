@@ -1,9 +1,9 @@
-// Component convertisor : décline un ou plusieurs composants tokenisés en variante (tablette, mobile…)
+// Ça change tout : décline un ou plusieurs composants tokenisés en variante (tablette, mobile…)
 // en respectant les 3 niveaux Fondation → Sémantique → Composants.
 // Règle : l'appareil/le mode vit dans le SET, jamais dans le nom (mêmes noms que la base).
 // Cycle : analyser → planifier (aperçu, aucune écriture) → appliquer (journalisé) → annuler (au besoin).
 
-penpot.ui.open("Component convertisor", "https://smeeters.github.io/convertisor/index.html", {
+penpot.ui.open("Ça change tout", "https://smeeters.github.io/convertisor/index.html", {
   width: 640,
   height: 780,
 });
