@@ -1,0 +1,13 @@
+{
+  "name": "That Changes Everything",
+  "description": "Turn tokenized components into a tablet (or other) variant: pick new values in a Desktop/Tablet comparison table, preview before writing anything, then create the variant token sets and a theme, with a conversion report and one-click undo. Works on several components at once. Available in English and French.",
+  "version": 2,
+  "code": "plugin.js",
+  "icon": "icon.png",
+  "permissions": [
+    "content:read",
+    "library:read",
+    "library:write",
+    "allow:localstorage"
+  ]
+}

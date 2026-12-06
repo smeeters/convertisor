@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>That Changes Everything</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+  <script type="module" crossorigin src="./index.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DZ-f26zM.css">
+</head>
+<body>
+<header class="top">
+  <img class="logo" src="./icon.png" alt="" width="34" height="34">
+  <span class="name" data-i18n="app.title">That Changes Everything</span>
+  <div class="lang" role="group" data-i18n-aria="lang.label" aria-label="Language">
+    <button type="button" id="lang-en" data-lang="en" aria-pressed="true" lang="en">EN</button>
+    <button type="button" id="lang-fr" data-lang="fr" aria-pressed="false" lang="fr">FR</button>
+  </div>
+</header>
+
+<main>
+  <section class="view" id="vide">
+    <div class="empty" data-i18n="empty">Select one or more tokenized components (for example buttons).</div>
+  </section>
+
+  <!-- 1. Édition : tableau Desktop / Variante -->
+  <section class="view" id="ed" hidden>
+    <h2 data-i18n="h.selected">Selected components</h2>
+    <div class="chips" id="composants"></div>
+
+    <h2 id="hCompare"></h2>
+    <div class="tbl" id="tbl" role="table" data-i18n-aria="tbl.aria" aria-label="Token comparison">
+      <div class="rw th" role="row">
+        <span role="columnheader" data-i18n="th.token">Token</span><span role="columnheader" data-i18n="th.desktop">Desktop</span>
+        <span role="columnheader" id="thVar"></span><span role="columnheader" data-i18n="th.edit">Edit</span>
+      </div>
+      <div id="liste" style="display:flex;flex-direction:column;gap:8px"></div>
+    </div>
+    <div class="empty" id="aucun" hidden data-i18n="noTokens">No size token found in this selection.</div>
+
+    <h2 data-i18n="h.variant">Variant</h2>
+    <input type="text" id="variante" data-i18n-aria="variant.aria" aria-label="Variant name">
+    <div class="hint" id="jeux"></div>
+
+    <h2 data-i18n="h.theme">Theme</h2>
+    <div class="seg" id="mode" role="group" data-i18n-aria="theme.aria" aria-label="Theme">
+      <button type="button" data-mode="new" aria-pressed="true" data-i18n="theme.new">New theme</button>
+      <button type="button" data-mode="existing" aria-pressed="false" data-i18n="theme.existing">Existing theme</button>
+    </div>
+    <div class="duo" id="blocNew">
+      <input type="text" id="themeGroup" data-i18n-ph="theme.group.ph" placeholder="Group (default: device)">
+      <input type="text" id="themeName" data-i18n-ph="theme.name.ph" placeholder="Name (default: the variant)">
+    </div>
+    <select id="themeExistant" hidden></select>
+    <label class="check"><input type="checkbox" id="activer"> <span><span data-i18n="theme.activate">Activate the theme after creation</span> <span class="hint" data-i18n="theme.activateHint">(may take a few seconds)</span></span></label>
+
+    <button class="go" id="apercu" type="button" data-i18n="btn.preview">Preview before applying</button>
+  </section>
+
+  <!-- 2. Aperçu : rien n'est écrit tant qu'on n'a pas appliqué -->
+  <section class="view" id="ap" hidden>
+    <h2 data-i18n="h.preview">Preview before applying</h2>
+    <div class="hint" data-i18n="preview.hint">Nothing is changed in your file until you click "Apply".</div>
+    <div id="apContenu"></div>
+    <div id="msgAp" hidden></div>
+    <div class="actions">
+      <button class="ghost" id="retour" type="button" data-i18n="btn.cancel">Cancel</button>
+      <button class="go" id="appliquer" type="button" data-i18n="btn.apply">Apply</button>
+    </div>
+  </section>
+
+  <!-- 3. Résultat : rapport de conversion -->
+  <section class="view" id="res" hidden>
+    <h2 data-i18n="h.report">Conversion report</h2>
+    <div id="resContenu"></div>
+    <div class="actions">
+      <button class="ghost" id="defaire" type="button" data-i18n="btn.undo">Undo the conversion</button>
+      <button class="go" id="terminer" type="button" data-i18n="btn.done">Done</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>

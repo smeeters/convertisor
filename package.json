@@ -1,0 +1,17 @@
+{
+  "name": "that-changes-everything",
+  "version": "6.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Penpot plugin — That Changes Everything / Ça change tout: turn tokenized components into a tablet (or other) variant through token sets and a theme.",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build && vite build --config vite.plugin.config.js",
+    "test": "node test/core.test.js && node test/i18n.test.js && npm run build && node test/sandbox.test.js"
+  },
+  "devDependencies": {
+    "@penpot/plugin-types": "^1.6.0",
+    "vite": "^8.0.0"
+  },
+  "license": "UNLICENSED"
+}
